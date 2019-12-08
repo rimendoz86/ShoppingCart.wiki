@@ -1,14 +1,12 @@
-Project: Shopping Cart
+## Project: Shopping Cart
 
-App/Project Requirements 
+### App/Project Requirements 
      An application to demonstrate placing orders for products with a shopping cart and to manage users.
 
-  Write-up/Documentation to include the following
+### Description/Rules/Diagram-UML/Screen Shots/Code/Github Link
+https://github.com/rimendoz86/WizardWarriors/
 
-     Description/Rules/Diagram-UML/Screen Shots/Code/Github Link
-     https://github.com/rimendoz86/WizardWarriors/
-
-     Folder/Files Layout
+### Folder/Files Layout
 
  ### Describe Where and How in-code were the follow concepts used,
 1. MVC - How you delineated your objects
