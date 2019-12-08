@@ -1,27 +1,14 @@
-Projects Due
-     1 Group - Game
-     2 Individual - Survey/Shopping Cart
-
-2 Projects to present Monday June 3, 2019  @ 11am to 1:30pm
-     Group and 1 Individual Project of your choice.
+Project: Shopping Cart
 
 App/Project Requirements 
-     
+     An application to demonstrate placing orders for products with a shopping cart and to manage users.
+
   Write-up/Documentation to include the following
 
      Description/Rules/Diagram-UML/Screen Shots/Code/Github Link
+     https://github.com/rimendoz86/WizardWarriors/
 
      Folder/Files Layout
-
-     Describe Where and How in-code were the follow concepts used,
-     
-     App/Project Requirements
-
-Write-up/Documentation to include the following
-
- Description/Rules/Diagram-UML/Screen Shots/Code/Github Link
-
- Folder/Files Layout
 
  ### Describe Where and How in-code were the follow concepts used,
 1. MVC - How you delineated your objects
