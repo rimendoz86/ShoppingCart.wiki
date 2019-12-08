@@ -11,18 +11,6 @@ https://github.com/rimendoz86/WizardWarriors/
 │   index.html
 │   jsconfig.json
 │   
-├───.vs
-│   │   ProjectSettings.json
-│   │   slnx.sqlite
-│   │   VSWorkspaceState.json
-│   │   
-│   ├───config
-│   │       applicationhost.config
-│   │       
-│   └───ShoppingCart
-│       └───v15
-│               .suo
-│               
 ├───.vscode
 │       settings.json
 │       
