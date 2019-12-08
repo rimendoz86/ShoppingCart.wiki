@@ -7,6 +7,68 @@ An application to demonstrate placing orders for products with a shopping cart a
 https://github.com/rimendoz86/WizardWarriors/
 
 ### Folder/Files Layout
+│   filetree.txt
+│   index.html
+│   jsconfig.json
+│   
+├───.vs
+│   │   ProjectSettings.json
+│   │   slnx.sqlite
+│   │   VSWorkspaceState.json
+│   │   
+│   ├───config
+│   │       applicationhost.config
+│   │       
+│   └───ShoppingCart
+│       └───v15
+│               .suo
+│               
+├───.vscode
+│       settings.json
+│       
+├───assets
+│       apple.jpg
+│       banana.jpg
+│       orange.jpg
+│       
+├───Database
+│   ├───00-Database
+│   │       Database.sql
+│   │       Security.sql
+│   │       
+│   ├───01-Tables
+│   │       entity_order.sql
+│   │       Product.sql
+│   │       User.sql
+│   │       xref_order_product.sql
+│   │       
+│   └───02-SavedQueries
+│           Users_Save.sql
+│           
+├───scripts
+│       App.js
+│       Binding.js
+│       Controller.js
+│       Model.js
+│       Models.js
+│       View.js
+│       
+├───styles
+│       style.css
+│       
+└───_API
+    │   APIBase.php
+    │   Models.php
+    │   
+    ├───Controllers
+    │       Login.php
+    │       Order.php
+    │       Product.php
+    │       User.php
+    │       
+    └───Data
+            Connection.php
+            Repository.php
 
  ### Describe Where and How in-code were the follow concepts used,
 1. MVC - How you delineated your objects
