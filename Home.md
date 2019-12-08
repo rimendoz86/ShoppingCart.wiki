@@ -23,7 +23,7 @@ Write-up/Documentation to include the following
 
  Folder/Files Layout
 
- Describe Where and How in-code were the follow concepts used,
+ ### Describe Where and How in-code were the follow concepts used,
 1. MVC - How you delineated your objects
 The Javascript project is Broken into an MVC Pattern Each singleton is it's own file and each model is in the models.js
 PHP is a Object Factory Using Repository Pattern, APIBase and Connection are the factories and the models are based on the controller and a shared models are in a Models.php file.
@@ -39,7 +39,8 @@ Using AJAX calls and the php api users can:
 * login, 
 * register, 
 * Get a list of products,
-* and submit an order. 
+* submit an order. 
+* read and update user information through table and form.
 5.  Form Validation - Reqular Expressions 
  This project contains a regex class and extension method defined in Models.php
 6.  User-Admin-Login
