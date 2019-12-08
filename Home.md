@@ -35,7 +35,11 @@ The shopping cart in it's entirety is stored in local storage to save the data i
 The user credentials are stored in the Backend PHP session storage for security reasons. No local or session storage is used in the Front end.
 4)  Databases SQL - Identify Entities, Xref, and Enum Tables
 This database uses xref and entity tables for the management of the survey questions, answers and survey assignments.
-Using AJAX calls and the php api users can login, register, Get a list of products and submit an order. 
+Using AJAX calls and the php api users can 
+login, 
+register, 
+Get a list of products,
+and submit an order. 
 5)  Form Validation - Reqular Expressions 
  This project contains a regex class and extension method defined in Models.php
 6)  User-Admin-Login
