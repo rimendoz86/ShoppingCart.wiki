@@ -4,7 +4,7 @@
 An application to demonstrate placing orders for products with a shopping cart and to manage users.
 
 ## Description/Rules/Diagram-UML/Screen Shots/Code/Github Link
-https://github.com/rimendoz86/WizardWarriors/
+GitHub: https://github.com/rimendoz86/ShoppingCart
 
 App is deployed to http://ShoppingCart.recks.pw
 
